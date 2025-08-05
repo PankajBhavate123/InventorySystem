@@ -7,6 +7,7 @@ public class demo {
 
 		
 		System.out.println("pankaj");
+		System.out.println("demo project of java");
 	}
 
 }
